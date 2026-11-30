@@ -41,14 +41,14 @@ Wybierz ten wariant, jeśli aplikacja ma odbierać łopatki jako lewy i prawy Ct
 
 1. Pobierz i rozpakuj [`VBAND-RP2040-CircuitPython_V2.zip`](VBAND-RP2040-CircuitPython_V2.zip).
 2. Jeśli płytka nie ma jeszcze CircuitPython, przytrzymaj BOOTSEL podczas podłączania i skopiuj obraz na dysk **RPI-RP2**. Po restarcie pojawi się **CIRCUITPY**. [`CircuitPython-RP2040-Zero-10.3.2.uf2`](CircuitPython-RP2040-Zero-10.3.2.uf2)
-3. Zrób kopię obecnych plików na **CIRCUITPY**. Skopiuj `boot.py` i `code.py` z archiwum V2 do głównego katalogu tego dysku, wysuń go i podłącz moduł ponownie.
+3. Skopiuj `boot.py` i `code.py` z archiwum V2 do głównego katalogu tego dysku, wysuń go i podłącz moduł ponownie.
 4. W MorseOSLAB wybierz **VBAND Keyboard** i sprawdź obie łopatki w **Free keying**.
 
 **Natywny UF2**
 
 [VBAND-RP2040-Zero_V2.uf2](VBAND-RP2040-Zero_V2.uf2)
 
-Zrób kopię plików z **CIRCUITPY**, jeśli płytka go używa. Przytrzymaj **BOOTSEL** podczas podłączania i skopiuj plik UF2 na dysk **RPI-RP2**. Po restarcie wybierz **VBAND Keyboard** i sprawdź łopatki w **Free keying**.
+Przytrzymaj **BOOTSEL** podczas podłączania i skopiuj plik UF2 na dysk **RPI-RP2**. Po restarcie wybierz **VBAND Keyboard** i sprawdź łopatki w **Free keying**.
 
 ### Inny mikrokontroler jako źródło MIDI
 
@@ -99,14 +99,14 @@ Choose this option to report the paddles as Left and Right Ctrl. **Tip → GP5 (
 
 1. Download and extract [`VBAND-RP2040-CircuitPython_V2.zip`](VBAND-RP2040-CircuitPython_V2.zip).
 2. If CircuitPython is not installed, hold BOOTSEL while connecting the board and copy the image to **RPI-RP2**. **CIRCUITPY** appears after reboot. [`CircuitPython-RP2040-Zero-10.3.2.uf2`](CircuitPython-RP2040-Zero-10.3.2.uf2)
-3. Back up the existing files on **CIRCUITPY**. Copy `boot.py` and `code.py` from the V2 archive to the root of that drive, eject it and reconnect the module.
+3. Copy `boot.py` and `code.py` from the V2 archive to the root of that drive, eject it and reconnect the module.
 4. Select **VBAND Keyboard** in MorseOSLAB and test both paddles in **Free keying**.
 
 **Native UF2**
 
 [VBAND-RP2040-Zero_V2.uf2](VBAND-RP2040-Zero_V2.uf2)
 
-Back up the files on **CIRCUITPY** if the board uses it. Hold **BOOTSEL** while connecting the board and copy the UF2 to **RPI-RP2**. After reboot, select **VBAND Keyboard** and test the paddles in **Free keying**.
+Hold **BOOTSEL** while connecting the board and copy the UF2 to **RPI-RP2**. After reboot, select **VBAND Keyboard** and test the paddles in **Free keying**.
 
 ### Using another microcontroller as a MIDI source
 
@@ -157,14 +157,14 @@ In diesem Modus meldet das Modul die Hebel als linke und rechte Strg-Taste. **Ti
 
 1. Lade das Archiv herunter und entpacke es. [`VBAND-RP2040-CircuitPython_V2.zip`](VBAND-RP2040-CircuitPython_V2.zip).
 2. Falls CircuitPython noch fehlt, halte beim Anschließen BOOTSEL gedrückt und kopiere das Image auf **RPI-RP2**. Nach dem Neustart erscheint **CIRCUITPY**. [`CircuitPython-RP2040-Zero-10.3.2.uf2`](CircuitPython-RP2040-Zero-10.3.2.uf2)
-3. Sichere die vorhandenen Dateien auf **CIRCUITPY**. Kopiere `boot.py` und `code.py` aus dem V2-Archiv in das Hauptverzeichnis, wirf das Laufwerk aus und schließe das Modul erneut an.
+3. Kopiere `boot.py` und `code.py` aus dem V2-Archiv in das Hauptverzeichnis, wirf das Laufwerk aus und schließe das Modul erneut an.
 4. Wähle in MorseOSLAB **VBAND Keyboard** und prüfe beide Hebel in **Free keying**.
 
 **Native UF2-Datei**
 
 [VBAND-RP2040-Zero_V2.uf2](VBAND-RP2040-Zero_V2.uf2)
 
-Sichere die Dateien auf **CIRCUITPY**, falls die Platine CircuitPython verwendet. Halte beim Anschließen **BOOTSEL** gedrückt und kopiere die UF2-Datei auf **RPI-RP2**. Wähle nach dem Neustart **VBAND Keyboard** und prüfe die Hebel in **Free keying**.
+Halte beim Anschließen **BOOTSEL** gedrückt und kopiere die UF2-Datei auf **RPI-RP2**. Wähle nach dem Neustart **VBAND Keyboard** und prüfe die Hebel in **Free keying**.
 
 ### Anderen Mikrocontroller als MIDI-Quelle verwenden
 
