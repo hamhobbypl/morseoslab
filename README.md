@@ -21,7 +21,7 @@ Mam dostępne płytki PCB do tego projektu. Jeśli wolisz wykonać moduł samodz
 | [MorseOSLAB-sch_V1.png](MorseOSLAB-sch_V1.png) | Schemat połączeń interfejsu w wersji V1. |
 | [MorseOSLAB-board-V1.png](MorseOSLAB-board-V1.png) | Podgląd projektu płytki PCB. |
 | [MorseOSLAB_GERBERS_V1.zip](MorseOSLAB_GERBERS_V1.zip) | Pliki Gerber i pliki wierceń potrzebne do zamówienia płytki. |
-| [MorseOSLAB-RP2350-V2.uf2](https://github.com/hamhobbypl/morseoslab/blob/main/MorseOSLAB-RP2350-V2.uf2) | Gotowy firmware dla Waveshare RP2350-Zero. |
+| [MorseOSLAB-RP2350-V2.uf2](MorseOSLAB-RP2350-V2.uf2) | Gotowy firmware dla Waveshare RP2350-Zero. |
 | [circuitpython-pico-10.3.1.uf2](circuitpython-pico-10.3.1.uf2) | Obraz CircuitPython 10.3.1 dla Raspberry Pi Pico. |
 | [boot.py](boot.py) | Konfiguracja interfejsu USB. |
 | [code.py](code.py) | Program odczytujący styki klucza i wysyłający zdarzenia MIDI. |
@@ -62,7 +62,7 @@ You can build the interface yourself at low cost using the schematic, manufactur
 | [MorseOSLAB-sch_V1.png](MorseOSLAB-sch_V1.png) | V1 wiring schematic. |
 | [MorseOSLAB-board-V1.png](MorseOSLAB-board-V1.png) | Preview of the PCB layout. |
 | [MorseOSLAB_GERBERS_V1.zip](MorseOSLAB_GERBERS_V1.zip) | Gerber and drill files for PCB fabrication. |
-| [MorseOSLAB-RP2350-V2.uf2](https://github.com/hamhobbypl/morseoslab/blob/main/MorseOSLAB-RP2350-V2.uf2) | Ready-to-flash firmware for Waveshare RP2350-Zero. |
+| [MorseOSLAB-RP2350-V2.uf2](MorseOSLAB-RP2350-V2.uf2) | Ready-to-flash firmware for Waveshare RP2350-Zero. |
 | [circuitpython-pico-10.3.1.uf2](circuitpython-pico-10.3.1.uf2) | CircuitPython 10.3.1 image for Raspberry Pi Pico. |
 | [boot.py](boot.py) | USB interface configuration. |
 | [code.py](code.py) | Reads the key contacts and sends MIDI events. |
@@ -103,7 +103,7 @@ Du kannst das Interface mit geringem Kostenaufwand selbst bauen. Schaltplan, Fer
 | [MorseOSLAB-sch_V1.png](MorseOSLAB-sch_V1.png) | Schaltplan des Interfaces in Version V1. |
 | [MorseOSLAB-board-V1.png](MorseOSLAB-board-V1.png) | Vorschau des Platinenlayouts. |
 | [MorseOSLAB_GERBERS_V1.zip](MorseOSLAB_GERBERS_V1.zip) | Gerber- und Bohrdateien für die Platinenfertigung. |
-| [MorseOSLAB-RP2350-V2.uf2](https://github.com/hamhobbypl/morseoslab/blob/main/MorseOSLAB-RP2350-V2.uf2) | Fertige Firmware für den Waveshare RP2350-Zero. |
+| [MorseOSLAB-RP2350-V2.uf2](MorseOSLAB-RP2350-V2.uf2) | Fertige Firmware für den Waveshare RP2350-Zero. |
 | [circuitpython-pico-10.3.1.uf2](circuitpython-pico-10.3.1.uf2) | CircuitPython 10.3.1 für den Raspberry Pi Pico. |
 | [boot.py](boot.py) | Konfiguration der USB-Schnittstelle. |
 | [code.py](code.py) | Liest die Tastenkontakte ein und sendet MIDI-Ereignisse. |
