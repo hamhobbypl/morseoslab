@@ -10,7 +10,7 @@
 
 Użyj płytki z wyprowadzonymi **GPIO 4 i GPIO 5**, portem USB z transmisją danych i trybem **BOOTSEL**. Dla RP2040 wybierz obraz CircuitPython przeznaczony dla swojej płytki i sprawdź nazwy pinów w kodzie.
 
-Moduł pozwala podłączyć fizyczny klucz telegraficzny do iPhone’a z aplikacją MorseOSLAB na iOS. Dzięki temu możesz ćwiczyć nadawanie alfabetem Morse’a na własnym kluczu, korzystając z ćwiczeń i dekodowania w aplikacji.
+Moduł pozwala podłączyć fizyczny klucz telegraficzny do iPhone’a z aplikacją MorseOSLAB na iOS i ANDROID. Dzięki temu możesz ćwiczyć nadawanie alfabetem Morse’a na własnym kluczu, korzystając z ćwiczeń i dekodowania w aplikacji.
 
 Mam dostępne płytki PCB do tego projektu. Jeśli wolisz wykonać moduł samodzielnie, w repozytorium znajdziesz schemat, pliki produkcyjne i gotowe oprogramowanie. Przy przygotowanych elementach sam montaż zajmuje kilka minut, a koszt modułu jest niewielki.
 
@@ -68,7 +68,7 @@ Możesz użyć innego mikrokontrolera, który zgłasza się do iPhone’a jako s
 
 Use a board with exposed **GPIO 4 and GPIO 5**, a USB data port and **BOOTSEL** mode. For an RP2040 board, choose its matching CircuitPython image and check the pin names in the code.
 
-This interface connects a physical Morse key to an iPhone running the MorseOSLAB app for iOS. Use your own key to practise sending Morse code and see what the app decodes.
+This interface connects a physical Morse key to an iPhone running the MorseOSLAB app for iOS and ANDROID. Use your own key to practise sending Morse code and see what the app decodes.
 
 You can build the interface yourself at low cost using the schematic, manufacturing files and ready-to-flash firmware in this repository. Once you have the parts ready, assembly takes just a few minutes.
 
@@ -126,7 +126,7 @@ You can use another microcontroller that presents itself to the iPhone as a stan
 
 Verwende eine Platine mit zugänglichen **GPIO 4 und GPIO 5**, einem USB-Datenanschluss und **BOOTSEL**-Modus. Wähle für eine RP2040-Platine das passende CircuitPython-Image und prüfe die Pinnamen im Code.
 
-Mit diesem Interface kannst du eine Morsetaste an ein iPhone mit der iOS-App MorseOSLAB anschließen. Damit kannst du das Geben von Morsezeichen mit deiner eigenen Taste üben und sehen, welche Zeichen die App dekodiert.
+Mit diesem Interface kannst du eine Morsetaste an ein iPhone mit der iOS-App und ANDROID MorseOSLAB anschließen. Damit kannst du das Geben von Morsezeichen mit deiner eigenen Taste üben und sehen, welche Zeichen die App dekodiert.
 
 Du kannst das Interface mit geringem Kostenaufwand selbst bauen. Schaltplan, Fertigungsdateien und die fertige Firmware findest du in diesem Repository. Wenn alle Bauteile bereitliegen, dauert der Zusammenbau nur wenige Minuten.
 
