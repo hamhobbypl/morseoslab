@@ -1,4 +1,4 @@
-# MorseOSLAB Interface
+# MorseOSLAB Interface iPhone(iOS)/Android
 
 <img src="MorseOSLAB-sch_V1.png" alt="Schemat interfejsu MorseOSLAB" width="400">
 
