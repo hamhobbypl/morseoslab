@@ -10,7 +10,7 @@
 
 Użyj płytki z wyprowadzonymi **GPIO 4 i GPIO 5**, portem USB z transmisją danych i trybem **BOOTSEL**. Dla RP2040 wybierz obraz CircuitPython przeznaczony dla swojej płytki i sprawdź nazwy pinów w kodzie.
 
-Moduł pozwala podłączyć fizyczny klucz telegraficzny do iPhone’a z aplikacją MorseOSLAB na iOS i ANDROID. Dzięki temu możesz ćwiczyć nadawanie alfabetem Morse’a na własnym kluczu, korzystając z ćwiczeń i dekodowania w aplikacji.
+Moduł pozwala podłączyć fizyczny klucz telegraficzny do iPhone’a/Android z aplikacją MorseOSLAB na iOS i ANDROID. Dzięki temu możesz ćwiczyć nadawanie alfabetem Morse’a na własnym kluczu, korzystając z ćwiczeń i dekodowania w aplikacji.
 
 Mam dostępne płytki PCB do tego projektu. Jeśli wolisz wykonać moduł samodzielnie, w repozytorium znajdziesz schemat, pliki produkcyjne i gotowe oprogramowanie. Przy przygotowanych elementach sam montaż zajmuje kilka minut, a koszt modułu jest niewielki.
 
@@ -52,7 +52,7 @@ Przytrzymaj **BOOTSEL** podczas podłączania i skopiuj plik UF2 na dysk **RPI-R
 
 ### Inny mikrokontroler jako źródło MIDI
 
-Możesz użyć innego mikrokontrolera, który zgłasza się do iPhone’a jako standardowe urządzenie **USB MIDI 1.0**. Wysyłaj komunikaty na **kanale 1**. W profilu MorseOSLAB **GP5 → nuta 69 (A4)**, a **GP4 → nuta 70 (A♯4/B♭4)**. Przy zwarciu styku do GND wyślij raz **Note On** z velocity **100**, a po zwolnieniu **Note Off** z velocity **0**. Aplikacja akceptuje też Note On z velocity 0 jako zwolnienie. Obsługuj oba styki niezależnie i eliminuj drgania styków. Wybierz urządzenie w **Settings → General → Key input**. Możesz dopasować numery nut dla obsługiwanego wejścia, jeśli aplikacja udostępnia dla niego ustawienia nut.
+Możesz użyć innego mikrokontrolera, który zgłasza się do iPhone’a/Android jako standardowe urządzenie **USB MIDI 1.0**. Wysyłaj komunikaty na **kanale 1**. W profilu MorseOSLAB **GP5 → nuta 69 (A4)**, a **GP4 → nuta 70 (A♯4/B♭4)**. Przy zwarciu styku do GND wyślij raz **Note On** z velocity **100**, a po zwolnieniu **Note Off** z velocity **0**. Aplikacja akceptuje też Note On z velocity 0 jako zwolnienie. Obsługuj oba styki niezależnie i eliminuj drgania styków. Wybierz urządzenie w **Settings → General → Key input**. Możesz dopasować numery nut dla obsługiwanego wejścia, jeśli aplikacja udostępnia dla niego ustawienia nut.
 
 ### Aktualizacja firmware’u RP2350-Zero
 
@@ -68,7 +68,7 @@ Możesz użyć innego mikrokontrolera, który zgłasza się do iPhone’a jako s
 
 Use a board with exposed **GPIO 4 and GPIO 5**, a USB data port and **BOOTSEL** mode. For an RP2040 board, choose its matching CircuitPython image and check the pin names in the code.
 
-This interface connects a physical Morse key to an iPhone running the MorseOSLAB app for iOS and ANDROID. Use your own key to practise sending Morse code and see what the app decodes.
+This interface connects a physical Morse key to an iPhone/Android running the MorseOSLAB app for iOS and ANDROID. Use your own key to practise sending Morse code and see what the app decodes.
 
 You can build the interface yourself at low cost using the schematic, manufacturing files and ready-to-flash firmware in this repository. Once you have the parts ready, assembly takes just a few minutes.
 
@@ -110,7 +110,7 @@ Hold **BOOTSEL** while connecting the board and copy the UF2 to **RPI-RP2**. Aft
 
 ### Using another microcontroller as a MIDI source
 
-You can use another microcontroller that presents itself to the iPhone as a standard **USB MIDI 1.0** device. Send messages on **channel 1**. The MorseOSLAB profile uses **GP5 → note 69 (A4)** and **GP4 → note 70 (A♯4/B♭4)**. When a contact closes to GND, send one **Note On** with velocity **100**. On release, send **Note Off** with velocity **0**. The app also accepts a velocity-zero Note On as a release. Debounce each contact and handle both independently. Select the device under **Settings → General → Key input**. You can adjust note numbers for compatible inputs when the app shows note settings.
+You can use another microcontroller that presents itself to the iPhone/Adnroid as a standard **USB MIDI 1.0** device. Send messages on **channel 1**. The MorseOSLAB profile uses **GP5 → note 69 (A4)** and **GP4 → note 70 (A♯4/B♭4)**. When a contact closes to GND, send one **Note On** with velocity **100**. On release, send **Note Off** with velocity **0**. The app also accepts a velocity-zero Note On as a release. Debounce each contact and handle both independently. Select the device under **Settings → General → Key input**. You can adjust note numbers for compatible inputs when the app shows note settings.
 
 ### Updating RP2350-Zero firmware
 
@@ -126,7 +126,7 @@ You can use another microcontroller that presents itself to the iPhone as a stan
 
 Verwende eine Platine mit zugänglichen **GPIO 4 und GPIO 5**, einem USB-Datenanschluss und **BOOTSEL**-Modus. Wähle für eine RP2040-Platine das passende CircuitPython-Image und prüfe die Pinnamen im Code.
 
-Mit diesem Interface kannst du eine Morsetaste an ein iPhone mit der iOS-App und ANDROID MorseOSLAB anschließen. Damit kannst du das Geben von Morsezeichen mit deiner eigenen Taste üben und sehen, welche Zeichen die App dekodiert.
+Mit diesem Interface kannst du eine Morsetaste an ein iPhone/Android mit der iOS-App und ANDROID MorseOSLAB anschließen. Damit kannst du das Geben von Morsezeichen mit deiner eigenen Taste üben und sehen, welche Zeichen die App dekodiert.
 
 Du kannst das Interface mit geringem Kostenaufwand selbst bauen. Schaltplan, Fertigungsdateien und die fertige Firmware findest du in diesem Repository. Wenn alle Bauteile bereitliegen, dauert der Zusammenbau nur wenige Minuten.
 
@@ -168,7 +168,7 @@ Halte beim Anschließen **BOOTSEL** gedrückt und kopiere die UF2-Datei auf **RP
 
 ### Anderen Mikrocontroller als MIDI-Quelle verwenden
 
-Du kannst einen anderen Mikrocontroller verwenden, der sich beim iPhone als Standardgerät für **USB MIDI 1.0** anmeldet. Sende die Nachrichten auf **Kanal 1**. Das MorseOSLAB-Profil verwendet **GP5 → Note 69 (A4)** und **GP4 → Note 70 (A♯4/B♭4)**. Sende beim Schließen eines Kontakts gegen GND einmal **Note On** mit Velocity **100**. Sende beim Loslassen **Note Off** mit Velocity **0**. Die App erkennt auch Note On mit Velocity 0 als Loslassen. Entprelle beide Kontakte und verarbeite sie unabhängig voneinander. Wähle das Gerät unter **Settings → General → Key input**. Bei kompatiblen Eingängen kannst du die Notennummern ändern, wenn die App die entsprechenden Einstellungen anzeigt.
+Du kannst einen anderen Mikrocontroller verwenden, der sich beim iPhone/Android als Standardgerät für **USB MIDI 1.0** anmeldet. Sende die Nachrichten auf **Kanal 1**. Das MorseOSLAB-Profil verwendet **GP5 → Note 69 (A4)** und **GP4 → Note 70 (A♯4/B♭4)**. Sende beim Schließen eines Kontakts gegen GND einmal **Note On** mit Velocity **100**. Sende beim Loslassen **Note Off** mit Velocity **0**. Die App erkennt auch Note On mit Velocity 0 als Loslassen. Entprelle beide Kontakte und verarbeite sie unabhängig voneinander. Wähle das Gerät unter **Settings → General → Key input**. Bei kompatiblen Eingängen kannst du die Notennummern ändern, wenn die App die entsprechenden Einstellungen anzeigt.
 
 ### Firmware-Update für RP2350-Zero
 
